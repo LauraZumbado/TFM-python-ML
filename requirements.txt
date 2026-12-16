@@ -1,0 +1,30 @@
+# Data manipulation
+pandas
+numpy
+
+# Data processing
+duckdb
+
+# Data visualization
+matplotlib
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Time series forecasting
+prophet
+pmdarima
+statsmodels
+
+# Optimization and model interpretability
+optuna
+shap
+
+# Calendar and holidays
+holidays
+
+# Model persistence
+joblib
