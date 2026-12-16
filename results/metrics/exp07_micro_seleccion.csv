@@ -1,0 +1,4 @@
+modelo,mae_oof,tipo
+Ensemble OOF NNLS,291.0884827573197,ensemble
+Linear Regression,310.1219618939014,individual
+Ensemble Top3 simple,315.8577817467044,ensemble

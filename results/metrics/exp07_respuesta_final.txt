@@ -1,0 +1,18 @@
+TFM — MODELOS FINALES
+
+MICRO
+Modelo seleccionado exclusivamente por desarrollo: Ensemble OOF NNLS
+Benchmark 2024: MAE=245.07; RMSE=332.87;
+R²=0.9856; MAPE=7.81%;
+sMAPE=7.89%; WAPE=6.22%.
+
+MACRO
+Modelo seleccionado exclusivamente por desarrollo: Prophet flexible
+Benchmark 2024: MAE=638.87; RMSE=940.87;
+R²=0.8854; MAPE=19.96%;
+sMAPE=17.73%; WAPE=16.23%.
+
+REGLA METODOLÓGICA
+Exp05 conserva la evidencia del aporte incremental de movilidad.
+Exp07 solo modifica el modelo operacional final si la mejora aparece en validación
+temporal de desarrollo; 2024 no se utiliza como criterio de selección.
