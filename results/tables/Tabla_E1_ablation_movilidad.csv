@@ -1,0 +1,5 @@
+Configuración,MAE,RMSE,WAPE,R2
+"History + Calendar
+(sin movilidad)",501.945171,707.990949,14.303863,0.874997
+"History + Calendar + Mobility
+(CORE)",310.121962,426.772618,8.891159,0.955049
